@@ -12,36 +12,60 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
 ## PROCEDURE
+Step 1: Setting Up the Workspace and Reference Axes 
+1. Set the drawing units to millimeters (mm) with a precision of 0.00m 
+2. Create a vertical centerline through the main axis of symmetry.
+3. Create the required horizontal reference lines with respect to the origin: the top circle center is 65 mm Above the central axis; the middle lower horizontal reference is 26 mm below the central axis; the bottom circle center is 24 mm below the middle horizontal reference, making it 50 mm below the central axis
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+<img width="610" height="978" alt="image" src="https://github.com/user-attachments/assets/7dc0592e-f83c-446c-8b49-af5f94382722" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
 
-5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+Step 2: Creating the Central Profile
+1. From the main origin, create the reference circles: inner circle Ø40 mm (R20 mm) and outer pitch circle Ø66 mm (R33mm).
+ 2. Create the internal circular cutouts with radius R6 mm.
+3. Arrange the R6 mm semicircular cutouts uniformly around the central profile using a Polar Array with 6 items.
+4. Trim the unwanted portions of the arcs to obtain the required continuous internal star/spline profile.
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
 
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
 
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
 
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+<img width="630" height="848" alt="image" src="https://github.com/user-attachments/assets/a0e1228e-18fc-40ef-80bb-d791b198aced" />
+
+
+
+    Step 3: Creating the Outer Lugs and Circular Ends
+ 1.Top Lug: At 65 mm above the center, create an inner hole of Ø20 mm (R10 mm) and an outer boundary circle of Ø32 mm (R16 mm).
+ 2.Bottom Center Lug: At 50 mm below the main center along the vertical centerline, create an inner hole of Ø10 mm (R5 mm) and an outer arc of Ø20 mm (R10 mm). 3.Left and Right Lower Lugs:Locate the centers 47 mm to the left and right of the vertical centerline and 26 mm below the main center. For the left side, use an inner hole of R7 mm and an outer curve of R10 mm . For the right side, use an outer curve of R10 mm with a symmetric arrangement.
+
+
+<img width="624" height="1138" alt="image" src="https://github.com/user-attachments/assets/319603aa-ff5a-4765-ad8b-bc48c6abfde6" />
+
+
+Step 4: Creating Connecting Tangent Arcs and Fillet 
+1.Upper Outer Curves:Connect the outer boundary of the top lug to the central profile using concave arcs of R64 mm on both sides using the Tangent-Tangent-Radius (TTR) Fillet method.
+2.Lower Outer Tangent Arcs: Create the connecting fillets between the central body and lower side lugs: left-side transition fillet R20 mm and right-side transition fillet R10 mm.
+3. Create the bottom connecting arc between the bottom center lug and the lower side lugs using a radius of R20 mm.
+
+
+
+
+Step 5: Trimming and Dimensioning
+1. Use the Trim command to remove construction lines, overlapping arcs and unwanted internal geometric elements.
+2.  2. Apply centerlines to all the circular holes. 3. Add the required dimensions: Ø20, Ø32, Ø40, Ø66, R64, R20, R10, R7, R6 and linear dimensions 65, 26, 24 and 47 mm. 
 
 
 ## SKETCHS
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
+<img width="761" height="535" alt="image" src="https://github.com/user-attachments/assets/6457d0f5-ce32-4be7-8d2c-8337b3d3188a" />
+
+<img width="684" height="811" alt="image" src="https://github.com/user-attachments/assets/99053bb1-e92f-44e8-89a7-110aa636f8cc" />
+
 
 
 ## RESULT
