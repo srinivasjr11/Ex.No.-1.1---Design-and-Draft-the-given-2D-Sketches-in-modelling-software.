@@ -18,7 +18,8 @@ Step 1: Setting Up the Workspace and Reference Axes
 3. Create the required horizontal reference lines with respect to the origin: the top circle center is 65 mm Above the central axis; the middle lower horizontal reference is 26 mm below the central axis; the bottom circle center is 24 mm below the middle horizontal reference, making it 50 mm below the central axis
 
 
-<img width="610" height="978" alt="image" src="https://github.com/user-attachments/assets/7dc0592e-f83c-446c-8b49-af5f94382722" />
+<img width="439" height="546" alt="image" src="https://github.com/user-attachments/assets/78f05259-63e8-460e-9c9d-3294d695c9c6" />
+
 
 
 
@@ -33,16 +34,16 @@ Step 2: Creating the Central Profile
 
 
 
-<img width="630" height="848" alt="image" src="https://github.com/user-attachments/assets/a0e1228e-18fc-40ef-80bb-d791b198aced" />
+<img width="638" height="403" alt="image" src="https://github.com/user-attachments/assets/20039b85-5147-4003-be58-3e176df8cb7d" />
+
 
 
 
     Step 3: Creating the Outer Lugs and Circular Ends
  1.Top Lug: At 65 mm above the center, create an inner hole of Ø20 mm (R10 mm) and an outer boundary circle of Ø32 mm (R16 mm).
  2.Bottom Center Lug: At 50 mm below the main center along the vertical centerline, create an inner hole of Ø10 mm (R5 mm) and an outer arc of Ø20 mm (R10 mm). 3.Left and Right Lower Lugs:Locate the centers 47 mm to the left and right of the vertical centerline and 26 mm below the main center. For the left side, use an inner hole of R7 mm and an outer curve of R10 mm . For the right side, use an outer curve of R10 mm with a symmetric arrangement.
-
-
-<img width="624" height="1138" alt="image" src="https://github.com/user-attachments/assets/319603aa-ff5a-4765-ad8b-bc48c6abfde6" />
+ 
+<img width="785" height="589" alt="image" src="https://github.com/user-attachments/assets/028ce90d-a496-4811-a4e5-47e7ff4b9a2f" />
 
 
 Step 4: Creating Connecting Tangent Arcs and Fillet 
@@ -62,7 +63,8 @@ Step 5: Trimming and Dimensioning
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
-<img width="761" height="535" alt="image" src="https://github.com/user-attachments/assets/6457d0f5-ce32-4be7-8d2c-8337b3d3188a" />
+<img width="520" height="613" alt="image" src="https://github.com/user-attachments/assets/6f955861-5d09-4101-9975-4e23c8813851" />
+
 
 <img width="684" height="811" alt="image" src="https://github.com/user-attachments/assets/99053bb1-e92f-44e8-89a7-110aa636f8cc" />
 
