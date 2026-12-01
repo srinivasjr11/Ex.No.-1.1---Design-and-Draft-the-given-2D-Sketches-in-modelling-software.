@@ -40,6 +40,7 @@ Step 2: Creating the Central Profile
 
 
     Step 3: Creating the Outer Lugs and Circular Ends
+    
  1.Top Lug: At 65 mm above the center, create an inner hole of Ø20 mm (R10 mm) and an outer boundary circle of Ø32 mm (R16 mm).
  2.Bottom Center Lug: At 50 mm below the main center along the vertical centerline, create an inner hole of Ø10 mm (R5 mm) and an outer arc of Ø20 mm (R10 mm). 3.Left and Right Lower Lugs:Locate the centers 47 mm to the left and right of the vertical centerline and 26 mm below the main center. For the left side, use an inner hole of R7 mm and an outer curve of R10 mm . For the right side, use an outer curve of R10 mm with a symmetric arrangement.
  
@@ -47,6 +48,7 @@ Step 2: Creating the Central Profile
 
 
 Step 4: Creating Connecting Tangent Arcs and Fillet 
+
 1.Upper Outer Curves:Connect the outer boundary of the top lug to the central profile using concave arcs of R64 mm on both sides using the Tangent-Tangent-Radius (TTR) Fillet method.
 2.Lower Outer Tangent Arcs: Create the connecting fillets between the central body and lower side lugs: left-side transition fillet R20 mm and right-side transition fillet R10 mm.
 3. Create the bottom connecting arc between the bottom center lug and the lower side lugs using a radius of R20 mm.
